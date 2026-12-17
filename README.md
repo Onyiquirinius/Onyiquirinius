@@ -17,6 +17,7 @@ Small, practical tools for operations work: delivery tracking, KPI summaries and
 
 - [Operations Dashboard](https://github.com/Onyiquirinius/operations-dashboard) — branch delivery performance in Python
 - [Excel Operations KPI Workbook](https://github.com/Onyiquirinius/excel-operations-kpi-workbook) — live Excel formulas, conditional formatting and charts
+- [KPI Tracker (Excel)](https://github.com/Onyiquirinius/kpi-tracker-excel) — Excel KPI tracker with traffic-light status, trend flags and a live dashboard
 - [Vendor Cost Tracker](https://github.com/Onyiquirinius/vendor-cost-tracker) — vendor cost and reliability comparison
 - [Data Cleaning Exercise](https://github.com/Onyiquirinius/data-cleaning-exercise) — standardising messy operational data
 - [Branch Expansion Toolkit](https://github.com/Onyiquirinius/branch-expansion-toolkit) — branch opening checklist and templates
