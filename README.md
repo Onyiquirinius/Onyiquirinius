@@ -13,6 +13,14 @@ Operations & Expansion Manager. I build structure into growing operations: branc
 
 Small, practical tools for operations work: delivery tracking, KPI summaries and data cleaning exercises in Python and Excel.
 
+## Featured projects
+
+- [Operations Dashboard](https://github.com/Onyiquirinius/operations-dashboard) — branch delivery performance in Python
+- [Excel Operations KPI Workbook](https://github.com/Onyiquirinius/excel-operations-kpi-workbook) — live Excel formulas, conditional formatting and charts
+- [Vendor Cost Tracker](https://github.com/Onyiquirinius/vendor-cost-tracker) — vendor cost and reliability comparison
+- [Data Cleaning Exercise](https://github.com/Onyiquirinius/data-cleaning-exercise) — standardising messy operational data
+- [Branch Expansion Toolkit](https://github.com/Onyiquirinius/branch-expansion-toolkit) — branch opening checklist and templates
+
 ## Tools
 
 Microsoft Excel | Python | Google Workspace | eClinicalWorks | Toolcan | CRM systems
