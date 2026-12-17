@@ -1,26 +1,25 @@
 # Francis Onyeji
 
-Operations & Expansion Manager. I build structure into growing operations: branch expansion, logistics coordination, team leadership and customer experience.
+Operations professional focused on delivery performance, vendor reliability, branch operations and data accuracy. I build practical tools and documented processes that help operations teams work consistently.
 
-## Results I have delivered
+Small, practical tools for operations work: delivery tracking, KPI summaries and data cleaning exercises.
 
-- Led branch expansion at Shoelab Nigeria Ltd, including the Abuja setup: space, hiring, tenancy and offer documentation
-- Managed 5,000+ monthly shipments at Shoppr; delivery delays down 15%, vendor costs down 10%
-- Led a team of 20+ at Surebet247; team efficiency up 25%
-- Handled 50+ patient calls a day for US medical practices at 98% satisfaction
+## Current focus
 
-## What I am building here
-
-Small, practical tools for operations work: delivery tracking, KPI summaries and data cleaning exercises in Python and Excel.
+- Delivery and dispatch performance tracking
+- Vendor reliability and cost comparison
+- Branch opening and expansion readiness
+- Data accuracy, records and reporting discipline
 
 ## Featured projects
 
-- [Operations Dashboard](https://github.com/Onyiquirinius/operations-dashboard) — branch delivery performance in Python
-- [Excel Operations KPI Workbook](https://github.com/Onyiquirinius/excel-operations-kpi-workbook) — live Excel formulas, conditional formatting and charts
-- [KPI Tracker (Excel)](https://github.com/Onyiquirinius/kpi-tracker-excel) — Excel KPI tracker with traffic-light status, trend flags and a live dashboard
+- [Operations Dashboard](https://github.com/Onyiquirinius/operations-dashboard) — branch delivery performance, vendor reliability and service quality reporting
+- [Excel Operations KPI Workbook](https://github.com/Onyiquirinius/excel-operations-kpi-workbook) — live KPI dashboard with vendor reliability scoring
+- [KPI Tracker (Excel)](https://github.com/Onyiquirinius/kpi-tracker-excel) — Excel KPI tracker with traffic-light thresholds
 - [Vendor Cost Tracker](https://github.com/Onyiquirinius/vendor-cost-tracker) — vendor cost and reliability comparison
 - [Data Cleaning Exercise](https://github.com/Onyiquirinius/data-cleaning-exercise) — standardising messy operational data
 - [Branch Expansion Toolkit](https://github.com/Onyiquirinius/branch-expansion-toolkit) — branch opening checklist and templates
+- [Operations SOP Library](https://github.com/Onyiquirinius/operations-sop-library) — Standard Operating Procedures for dispatch, vendors, branch opening, complaints and records
 
 ## Tools
 
